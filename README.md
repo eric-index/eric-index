@@ -12,31 +12,14 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/eric.index/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/eric-index/)
+[![Hire Me](https://img.shields.io/badge/Hire%20Me-Let's%20Work%20Together-2563EB?style=for-the-badge&logo=handshake&logoColor=white)](https://tally.so/r/OQGpA7)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/ericindex)
 
 </div>
 
----
-
-## ⚙️ TECH STACK
-
-<div align="center">
-
-### BACKEND & WEB DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=php,laravel,wordpress,mysql,javascript,typescript,html,css,bootstrap&theme=dark" />
-
-### SOFTWARE & GAME DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=cs,cpp,lua,unity,git,github,vscode,linux&theme=dark" />
-
-</div>
-
----
-
 ## 👾 ABOUT ME
 
-Hey! I'm **Eric Amorim**, a software developer from Brazil 🇧🇷.
+Hey! I'm **Eric Amorim**, a software engineer from Brazil 🇧🇷.
 
 I enjoy building software, exploring new technologies and experimenting with ideas that combine functionality, creativity and design. My professional journey started in 2018 with web development, especially the PHP ecosystem, and gradually expanded into different areas of software engineering. I'm also appreciate game & modding development, retro computing, and technology behind interactive experiences, since 2009 exploring this area.
 
@@ -50,12 +33,13 @@ namespace EricAmorim;
 class Developer
 {
     public string $name = "Eric Amorim";
-    public string $role = "Software Developer";
+    public string $role = "Software Engineer";
 
     public array $interests = [
         "Software Engineering",
         "Game Development",
-        "Retro Computing"
+        "Retro Computing",
+        "AI"
     ];
 
     public function mission(): string
@@ -68,18 +52,41 @@ $developer = new Developer();
 
 echo $developer->mission();
 ```
----
 
-## 📊 GITHUB STATISTICS
+## ⚙️ TECH STACK
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=eric-index&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+### Languages & Programming
+[![Languages](https://skillicons.dev/icons?i=php,cs,cpp,js,ts,python,lua,bash&theme=dark)](https://skillicons.dev)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eric-index&layout=compact&theme=tokyonight&hide_border=true" />
+### Frameworks & Application Development
+[![Frameworks](https://skillicons.dev/icons?i=laravel,wordpress,dotnet,react,nodejs,bootstrap,tailwind&theme=dark)](https://skillicons.dev)
+
+### Databases & Backend Infrastructure
+[![Databases](https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase,redis&theme=dark)](https://skillicons.dev)
+
+### Desktop, Systems & Operating Systems
+[![Systems](https://skillicons.dev/icons?i=linux,arch,ubuntu,windows,visualstudio,vscode&theme=dark)](https://skillicons.dev)
+
+### DevOps, Cloud & Development Tools
+[![Tools](https://skillicons.dev/icons?i=git,github,githubactions,docker,cloudflare,aws,azure,gcp,vercel&theme=dark)](https://skillicons.dev)
+
+### Game Development & Creative Technologies
+[![GameDev](https://skillicons.dev/icons?i=godot,unity,blender,cs,cpp,lua&theme=dark)](https://skillicons.dev)
 
 </div>
 
+## 🤖 AI & Modern Development Practices
+
+- AI-assisted software engineering
+- LLM-powered development workflows
+- Code generation, refactoring & debugging
+- Automation and intelligent integrations
+- Rapid prototyping and product development
+
+---
+![GitHub Stats](https://gitshine.com/card/eric-index)
 ---
 
 <div align="center">
