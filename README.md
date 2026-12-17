@@ -1,7 +1,7 @@
 <div align="center"> 
   
 <a href="https://github.com/eric-index">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Building+software.;Exploring+the+world+of+GameDev+and+Modding.;Turning+ideas+into+interactive+experiences.;Always+building.+Always+learning." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=12a621&center=true&vCenter=true&width=600&lines=Building+software.;Exploring+the+world+of+GameDev+and+Modding.;Turning+ideas+into+interactive+experiences.;Always+building.+Always+learning." />
 </a>
 
 <br/>
@@ -17,11 +17,11 @@
 
 </div>
 
-## 👾 ABOUT ME
+## 👨🏻‍💻 ABOUT ME
 
 Hey! I'm **Eric Amorim**, a software engineer from Brazil 🇧🇷.
 
-I enjoy building software, exploring new technologies and experimenting with ideas that combine functionality, creativity and design. My professional journey started in 2018 with web development, especially the PHP ecosystem, and gradually expanded into different areas of software engineering. I'm also appreciate game & modding development, retro computing, and technology behind interactive experiences, since 2009 exploring this area.
+I enjoy building software, exploring new technologies and experimenting with ideas that combine functionality, creativity and design. My professional journey started in 2018 with web development, especially the PHP ecosystem, and gradually expanded into different areas of software engineering. I'm also appreciate game & modding development, retro computing, and technology behind interactive experiences, things I have been exploring as a personal interest since 2009.
 
 This GitHub is my development playground. A place to share projects, experiments, prototypes, ideas and everything I'm building along the way.
 
@@ -95,5 +95,5 @@ echo $developer->mission();
 
 **Thanks for visiting my little corner of the internet.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:2563EB&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12a621,100:0a6e14&height=100&section=footer" />
 </div> 
