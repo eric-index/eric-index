@@ -21,37 +21,7 @@
 
 Hey! I'm **Eric Amorim**, a software engineer from Brazil 🇧🇷.
 
-I enjoy building software, exploring new technologies and experimenting with ideas that combine functionality, creativity and design. My professional journey started in 2018 with web development, especially the PHP ecosystem, and gradually expanded into different areas of software engineering. I'm also appreciate game & modding development, retro computing, and technology behind interactive experiences, things I have been exploring as a personal interest since 2009.
-
-This GitHub is my development playground. A place to share projects, experiments, prototypes, ideas and everything I'm building along the way.
-
-```php
-<?php
-
-namespace EricAmorim;
-
-class Developer
-{
-    public string $name = "Eric Amorim";
-    public string $role = "Software Engineer";
-
-    public array $interests = [
-        "Software Engineering",
-        "Game Development",
-        "Retro Computing",
-        "AI"
-    ];
-
-    public function mission(): string
-    {
-        return "Turning ideas into software, one commit at a time.";
-    }
-}
-
-$developer = new Developer();
-
-echo $developer->mission();
-```
+I enjoy building software and games, exploring new technologies, and experimenting with ideas that combine functionality, creativity, and design. My professional journey started in 2018 with web development, particularly within the PHP/Laravel ecosystem, and gradually expanded into different areas of software engineering. I'm also enjoy game modding, retro computing, and the technology behind interactive experiences — interests I've been exploring since 2009.
 
 ## ⚙️ TECH STACK
 
